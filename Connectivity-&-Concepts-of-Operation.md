@@ -21,10 +21,17 @@ As the purpose of the project is to design an "amplification brick" and not enfo
 
 One of the important drivers for multiple TAS3251 control is that the chip can only have 2 different I2C addresses. This is OK for 2x2 ways speakers, but the design shall be able to implement 3 ways speakers or additional subwoofers. So ideally, up to 4 NeatAmp boards should be possible to work together. 
 
-To achieve this, 2 options have been identified:
+To achieve this, 2 options are identified:
 * Option 1: have a controller with different I2C pots: one controls boards 1&2, the second controls boards 3&4, and so on,
 * Option 2: use the controllable address pin (ADR) of the TAS3251 chips:
     * the controller set "High" the ADR pin of the chip it needs to drive,
     * then it sends the I2C commands to the associated I2C address,
     * then sets "Low" the ADR pin of the chip,
     * this way, the controller can "address" multiple chips. 
+
+Both options can be used with the NeatAmp:
+* an external controller controls several NeatAmp boards in slave mode,
+* one NeatAmp board acts as master board, and with its embedded uC controls at the same time another NeatAmp board in slave mode, on the main I2C bus,
+* one NeatAmp board acts as master board, and with its embedded uC controls at the same time another NeatAmp board in slave mode, on the I2C2 bus,
+* one NeatAmp board acts as master board, and with its embedded uC controls at the same time other NeatAmp boards selecting them using the ADR pin trick,
+* ...
