@@ -1,0 +1,20 @@
+# TAS3251
+## TAS3251 reference information
+[Datasheet TAS3251 ](http://www.ti.com/product/TAS3251)
+
+[TAS3251 process flows (Rev. A)](http://www.ti.com/lit/an/slaa799a/slaa799a.pdf)
+
+[TAS3251 Evaluation Board](http://www.ti.com/tool/TAS3251EVM?keyMatch=TAS3251EVM)
+
+## Existing projects with TAS3251 
+[ada-sound/ADA](https://github.com/ada-sound/ADA)
+
+[N7DAMP-digital-power-amplifier-TAS325-x-2-quadro](https://github.com/chipdipru/N7DAMP-digital-power-amplifier-TAS325-x-2-quadro-)
+
+## TAS3251 - Other potentially helpful references
+[Using the MSP430 Launchpad as a Standalone I2C Host for Audio Products](http://www.ti.com/lit/an/slaa605a/slaa605a.pdf)
+
+# STM32
+## stm32F030C8T6 Reference information
+[stm32f030c8](https://www.st.com/content/st_com/en/products/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus/stm32-mainstream-mcus/stm32f0-series/stm32f0x0-value-line/stm32f030c8.html)
+
