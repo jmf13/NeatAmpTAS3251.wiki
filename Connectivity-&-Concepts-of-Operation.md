@@ -35,3 +35,13 @@ Both options can be used with the NeatAmp:
 * one NeatAmp board acts as master board, and with its embedded uC controls at the same time another NeatAmp board in slave mode, on the I2C2 bus,
 * one NeatAmp board acts as master board, and with its embedded uC controls at the same time other NeatAmp boards selecting them using the ADR pin trick,
 * ...
+
+Software in the NeatAmp uC can be developed and adapted to support those different configurations.
+
+# Concepts of Operation for DSP configuration
+
+The NeatAmp board offers several options for the configuration of the DSP regosters of the TAS3251:
+* by an external controller, using the main I2C bus,
+* by the NeatAmp board uC, the registers being hard coded in the uC code (header file),
+* by the NeatAmp board uC, the parameters being stored in the board EEprom,
+* other scenarios to be imagined with the available bricks 
