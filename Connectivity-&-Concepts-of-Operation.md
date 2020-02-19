@@ -3,7 +3,7 @@ Basic configuration:
 * Connector: I2S (MCLK, SCLK, LRCK, SDIN, SDOUT)
 * Connector: I2C (SDA, SCL, GND, 3.3V - Grove pinout)
 * Pin Header: ADR, RESET_AMP, DAC_MUTE, FAULT, CLIP, GND
-* Pin Header Fred Adjust
+* Pin Header Freq Adjust
 * Pin Header: Volume by external pot (+3.3V, AI, GND)
 * Pin Header: 9xGPIO (9xDI, GND) for various purposes
 * Pin Header for uC programming (same as pinout as ST-Link)
