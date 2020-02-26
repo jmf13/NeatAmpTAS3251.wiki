@@ -1,7 +1,15 @@
 # Different sources about making PCB stencils with Laser Cutter
 [Adafruit DIY Solder Paste Stencils on Kapton](https://learn.adafruit.com/smt-manufacturing/laser-cut-stencils)
+
+
 [Laser Etching SMT Stencils Tutorial](https://lowpowerlab.com/2015/03/27/laser-etching-smt-stencils-tutorial/)
-And associated video: [Video Laser cutting/etching SMT stencils from mylar (How to)](https://www.youtube.com/watch?v=zyB-01p7AtI)
+
+
+And associated video: 
+
+[Video Laser cutting/etching SMT stencils from mylar (How to)](https://www.youtube.com/watch?v=zyB-01p7AtI)
+
+
 [Instructable Polyimide (Kapton) PCB Solder Paste Stencil](https://www.instructables.com/id/Polyimide-Kapton-PCB-Solder-Paste-Stencil/)
 
 Parameters that seem to work:
