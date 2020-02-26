@@ -5,3 +5,5 @@
 [Connectivity & Concepts of Operation](https://github.com/jmf13/NeatAmpTAS3251/wiki/Connectivity-&-Concepts-of-Operation)
 
 [Functional analysis](https://github.com/jmf13/NeatAmpTAS3251/wiki/Functional-Analysis)
+
+[Making PCB stencils with Laser Cutter](https://github.com/jmf13/NeatAmpTAS3251/wiki/Links-about-making-PCB-stencils-with-Laser-Cutter)
