@@ -18,6 +18,10 @@
 ## stm32F030C8T6 Reference information
 [stm32f030c8](https://www.st.com/content/st_com/en/products/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus/stm32-mainstream-mcus/stm32f0-series/stm32f0x0-value-line/stm32f030c8.html)
 
+
+stm32duino variant for stm32F030C8 : [STM32F030C8T6 variant](https://github.com/r-pv/rSTM32F030C8T6_ProMiniPlus)
+
+
 # Misc
 [Using KiCad with JLCPCB Assembly Service](https://dubiouscreations.com/2019/10/21/using-kicad-with-jlcpcb-assembly-service/)
 
