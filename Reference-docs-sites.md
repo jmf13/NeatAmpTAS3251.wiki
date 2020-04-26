@@ -21,6 +21,7 @@
 
 stm32duino variant for stm32F030C8 : [STM32F030C8T6 variant](https://github.com/r-pv/rSTM32F030C8T6_ProMiniPlus)
 
+[Platform specification for Arduino (how to add new hardware)](https://arduino.github.io/arduino-cli/platform-specification/)
 
 # Misc
 [Using KiCad with JLCPCB Assembly Service](https://dubiouscreations.com/2019/10/21/using-kicad-with-jlcpcb-assembly-service/)
