@@ -27,3 +27,5 @@ stm32duino variant for stm32F030C8 : [STM32F030C8T6 variant](https://github.com/
 [Using KiCad with JLCPCB Assembly Service](https://dubiouscreations.com/2019/10/21/using-kicad-with-jlcpcb-assembly-service/)
 
 [Arduino: I2C - Broadcast to find Slaves present on Bus](https://forum.arduino.cc/index.php?topic=61520.0)
+
+[Using The Second I2C Port – Wire1](https://www.bitsnblobs.com/using-the-second-i2c-port-wire1/)
