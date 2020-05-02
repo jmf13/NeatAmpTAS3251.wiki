@@ -28,6 +28,8 @@ The stm32duino variant DISCO_F072RB has 2 x I2C
 
 The stm32duino variant EEXTR_F030_V1 is built of stm32F030C8 uC, but it has some external oscillator; so not immediate to use
 
+[To use a second I2C port with stm32duino](https://github.com/stm32duino/wiki/wiki/API#i2c)
+
 # Misc
 [Using KiCad with JLCPCB Assembly Service](https://dubiouscreations.com/2019/10/21/using-kicad-with-jlcpcb-assembly-service/)
 
