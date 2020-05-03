@@ -7,3 +7,5 @@
 [Functional analysis](https://github.com/jmf13/NeatAmpTAS3251/wiki/Functional-Analysis)
 
 [Making PCB stencils with Laser Cutter](https://github.com/jmf13/NeatAmpTAS3251/wiki/Links-about-making-PCB-stencils-with-Laser-Cutter)
+
+[I2S connectivity](https://github.com/jmf13/NeatAmpTAS3251/wiki/I2S-connectivity)
