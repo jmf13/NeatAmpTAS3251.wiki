@@ -9,3 +9,5 @@
 [Making PCB stencils with Laser Cutter](https://github.com/jmf13/NeatAmpTAS3251/wiki/Links-about-making-PCB-stencils-with-Laser-Cutter)
 
 [I2S connectivity](https://github.com/jmf13/NeatAmpTAS3251/wiki/I2S-connectivity)
+
+[Soldering](https://github.com/jmf13/NeatAmpTAS3251/wiki/Soldering-information-and-parameters)
