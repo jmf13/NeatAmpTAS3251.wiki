@@ -39,4 +39,6 @@ There is also an I2C 256K EEprom for parameters and DSP configurations storage.
 A 3D rendring of the PCB:
 ![](https://github.com/jmf13/NeatAmpTAS3251/blob/master/Pictures/TAS3251_3D.JPG)
 
+![Under operation](https://github.com/jmf13/NeatAmpTAS3251/blob/master/Pictures/IMG_20200510_144029.jpg)
+
 As of the 10/05/02/2020 boards are working on the bench. Everything looks fine !
