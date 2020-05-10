@@ -41,4 +41,4 @@ A 3D rendring of the PCB:
 
 ![Under operation](https://github.com/jmf13/NeatAmpTAS3251/blob/master/Pictures/IMG_20200510_144029.jpg)
 
-As of the 10/05/02/2020 boards are working on the bench. Everything looks fine !
+As of the 10/05/2020 boards are working on the bench. Everything looks fine !
