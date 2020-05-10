@@ -17,3 +17,12 @@ Parameters that seem to work:
 * LowPowerLab: speed 470 mm/s 25W
 * TTT: on my 50W laser I set .3mm Y step, 200mm/s speed and 12.5% power
 * Instructable: For the Trotec Speed 300, which is a 80Watt laser, ENGRAVE.  75% Power.  10% Speed.  500 PPI
+
+The TAS3251 was not difficult to solder using a "mini stencil" I made using a laser cutter and transparency films (the mylar ones that go in laser printers, 0.1mm thick)
+
+The parameters used for the Trotec 400 laser cutter are:
+* pads: raster, laser CO2, P:40, V:8, Freq:1000 (other working values: gravure CO2 P:20, V:4 ou 5, Freq:1000)
+* border: Cut CO2, P:11, V:6, Freq 1000 (a bit too weak)  
+![mini stencil](https://github.com/jmf13/NeatAmpTAS3251/blob/master/Pictures/IMG_20200502_205909.jpg)
+
+And at the end... it worked
