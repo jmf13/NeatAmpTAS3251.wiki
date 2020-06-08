@@ -11,3 +11,5 @@
 [I2S connectivity](https://github.com/jmf13/NeatAmpTAS3251/wiki/I2S-connectivity)
 
 [Soldering](https://github.com/jmf13/NeatAmpTAS3251/wiki/Soldering-information-and-parameters)
+
+[DSP and consistency with MiniDSP parameters](https://github.com/jmf13/NeatAmpTAS3251/wiki/DSP-and-consistency-with-MiniDSP-parameters)
