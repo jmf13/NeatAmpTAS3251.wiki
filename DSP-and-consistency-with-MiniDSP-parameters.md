@@ -14,8 +14,9 @@ In other implementations, including TI, when Q appears, it is in fact QxA which 
 
 From slaa447: Q - Quality factor (except in peaking EQ, A·Q is the qualify factor)
 
-From :[Audio Cookbook](http://shepazu.github.io/Audio-EQ-Cookbook/audio-eq-cookbook.html)
+From : [Audio Cookbook](http://shepazu.github.io/Audio-EQ-Cookbook/audio-eq-cookbook.html)
 the EE kind of definition, except for peakingEQ in which A*Q is the classic EE Q. That adjustment in definition was made so that a boost of N dB followed by a cut of N dB for identical Q and f0/Fs results in a precisely flat unity gain filter or "wire".
 
-So, if you have parameters F, Gain, Q for the miniDSP, on some other systems (like TAS3251), you need to apply F, Gain and Q.A (with A = A = 10^(Gain/40))
+**So, if you have parameters F, Gain, Q for the miniDSP, on some other systems (like TAS3251), you need to apply F, Gain and Q.A (with A = A = 10^(Gain/40))**
 
+Good to have "solved" that :-)
