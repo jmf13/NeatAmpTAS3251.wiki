@@ -19,6 +19,6 @@ the EE kind of definition, except for peakingEQ in which A*Q is the classic EE Q
 
 **So, if you have parameters F, positive Gain, Q for the miniDSP, on some other systems (like TAS3251), you need to apply F, Gain and Q.A (with A = A = 10^(Gain/40))**
 
-**If negative Gain, Q for the miniDSP, on some other systems (like TAS3251), you need to apply F, Gain and Q/A (with A = A = 10^(Gain/40))**
+**If negative Gain, Q for the miniDSP, on some other systems (like TAS3251), you need to apply F, Gain and Q/A**
 
 Good to have "solved" that :-)
