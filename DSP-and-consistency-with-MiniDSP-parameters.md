@@ -22,3 +22,9 @@ the EE kind of definition, except for peakingEQ in which A*Q is the classic EE Q
 **If negative Gain, Q for the miniDSP, on some other systems (like TAS3251), you need to apply F, Gain and Q/A**
 
 Good to have "solved" that :-)
+
+It happens that the TI PPC3 software, and its graphical interface does not allow to program all required Biquads fior the LX-Mini:
+* Q is limited to 10, where higher numbers are required for the LX-Mini
+* The shelf filters don't have a Q parameter
+
+So the option will be to enter Biquads values manually. Important: for TAS3251, the biquads coefficients have to be scaled so that no coeff is greater than 1, using the process described in section 6 of [slaa447 - Configure the Coefficients for Digital Biquad Filters in TLV320AIC3xxx Family](http://www.ti.com/lit/an/slaa447/slaa447.pdf)
