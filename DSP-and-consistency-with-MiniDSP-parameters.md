@@ -21,7 +21,7 @@ the EE kind of definition, except for peakingEQ in which A*Q is the classic EE Q
 
 **If negative Gain, Q for the miniDSP, on some other systems (like TAS3251), you need to apply F, Gain and Q/A**
 
-Good to have "solved" that :-)
+Edit: Looks like it gets quite near from the rights values, but not exactly spot on for hih Q values (at least negative) 
 
 It happens that the TI PPC3 software, and its graphical interface does not allow to program all required Biquads fior the LX-Mini:
 * Q is limited to 10, where higher numbers are required for the LX-Mini
