@@ -28,3 +28,9 @@ It happens that the TI PPC3 software, and its graphical interface does not allow
 * The shelf filters don't have a Q parameter
 
 So the option will be to enter Biquads values manually. Important: for TAS3251, the biquads coefficients have to be scaled so that no coeff is greater than 1, using the process described in section 6 of [slaa447 - Configure the Coefficients for Digital Biquad Filters in TLV320AIC3xxx Family](http://www.ti.com/lit/an/slaa447/slaa447.pdf)
+
+I developped an Excel sheet for that. What is not well explained in this slaa447 TI app note, is that this scaling of the coefficients have an affect on the gain (obvious when you think to it), which has to be compensated somewhere, for ex in the Gain stage of the signal processing branch. Looking at how PPC3 implements this, it looks like:
+- if "gain" is selected and a value given < 0db => this is in b0 biquad value (b1, b2, a1, a2 =0)
+- if "gain" is > 0db, then it is done "somewhere" else (not identified yet)
+
+Best option will be to compute the factors in the excel sheet, combine them, stranslate them in dB and push that in one of the filters. 
