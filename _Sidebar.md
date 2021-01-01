@@ -12,4 +12,6 @@
 
 [Soldering](https://github.com/jmf13/NeatAmpTAS3251/wiki/Soldering-information-and-parameters)
 
+[Board-building-and-powering-sequence](https://github.com/jmf13/NeatAmpTAS3251/wiki/Board-building-and-powering-sequence)
+
 [DSP and consistency with MiniDSP parameters](https://github.com/jmf13/NeatAmpTAS3251/wiki/DSP-and-consistency-with-MiniDSP-parameters)
