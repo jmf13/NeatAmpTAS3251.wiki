@@ -13,3 +13,7 @@ For Hot Air, I used 300-350°C and setting "2" for the airflow.
 Hot air has been used to solder L5 and C42 (failed to do it with the soldering iron ; easy with hot air)
 
 The TAS3251 was not difficult to solder using a "mini stencil" I made using a laser cutter and transparency films (the mylar ones that go in laser printers, 0.1mm thick)
+
+To fine tune the TAS3251 soldering, I use flux and 1 and 2 mm C1 / C2 soldering tips. Those tips have the hability to carry a small amount of solder to the tips, or, reverse, to pull some extra solder from the pins.
+
+I used a basic Newacalow 878D soldering station. 
