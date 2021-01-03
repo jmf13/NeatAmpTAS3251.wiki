@@ -1,4 +1,4 @@
-Input Mixer
+Input Mixer:
 
 0x5C 0x1D Left to Left   4 / 9.23 0x00800000 Left Channel Mixer  Left Input Gain
 
@@ -9,4 +9,6 @@ Input Mixer
 0x68 0x1D Right to Right 4 / 9.23 0x00800000 Right Channel Mixer Right Input Gain
 
 
-Volume Control: Page 0 Registers 3D and 3E
+Volume Control: 
+
+Page 0 Registers 3D and 3E
