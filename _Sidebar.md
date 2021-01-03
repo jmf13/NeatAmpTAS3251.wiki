@@ -15,3 +15,5 @@
 [Board-building-and-powering-sequence](https://github.com/jmf13/NeatAmpTAS3251/wiki/Board-building-and-powering-sequence)
 
 [DSP and consistency with MiniDSP parameters](https://github.com/jmf13/NeatAmpTAS3251/wiki/DSP-and-consistency-with-MiniDSP-parameters)
+
+[TAS3251 DSP configuration](https://github.com/jmf13/NeatAmpTAS3251/wiki/TAS3251-DSP-configuration)
