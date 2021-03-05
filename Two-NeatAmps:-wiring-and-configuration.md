@@ -20,4 +20,11 @@ Slave board:
 uC Software: Slave
 
 Test sequence:
+1. Test master alone
+2. When master works, connect Slave as listed above
+3. On slave, set JP1: Forced Reset by uC, jumper on Pins 1-2 (down) to force the reset of the Slave
+4. Check that the slave TAS is successfully configured by the Master board, especiually that volume control works
+5. Check that the control of the slave Forced reset is working
+6. Once the Slave control by the master tests are OK, set JP1: Forced Reset by uC, jumper on Pins 2-3 (up)
+
 
